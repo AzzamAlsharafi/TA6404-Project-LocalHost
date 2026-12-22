@@ -1,0 +1,35 @@
+family,structure,metric,x_variable,alpha,intercept,ci95_low,ci95_high,r_squared,slope_stderr,theory,verdict,reason,n_points
+random-average,trie,build_median_ms,total_chars,1.012201,-10.817620,0.994742,1.029659,0.999846,0.006289,1.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+random-average,trie,node_count,n,0.949646,2.133114,0.946214,0.953078,0.999993,0.001236,,inconclusive,no theoretical exponent was specified for this measurement,6
+random-average,trie,estimated_bytes,n,0.949527,6.159573,0.946122,0.952933,0.999993,0.001227,,inconclusive,no theoretical exponent was specified for this measurement,6
+random-average,radix,build_median_ms,total_chars,1.052420,-11.615967,1.016124,1.088716,0.999383,0.013075,1.000,inconsistent,the theoretical exponent lies outside the 95% confidence interval; discuss the discrepancy,6
+random-average,radix,node_count,n,0.993127,0.286650,0.978029,1.008225,0.999880,0.005439,1.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+random-average,radix,estimated_bytes,n,0.983828,5.020859,0.972015,0.995641,0.999925,0.004255,,inconclusive,no theoretical exponent was specified for this measurement,6
+shared-stem-high-compression,trie,build_median_ms,total_chars,1.005725,-11.337968,0.987592,1.023858,0.999831,0.006532,1.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+shared-stem-high-compression,trie,node_count,n,0.968548,2.571850,0.967010,0.970086,0.999999,0.000554,,inconclusive,no theoretical exponent was specified for this measurement,6
+shared-stem-high-compression,trie,estimated_bytes,n,0.968478,6.597854,0.967003,0.969953,0.999999,0.000531,,inconclusive,no theoretical exponent was specified for this measurement,6
+shared-stem-high-compression,radix,build_median_ms,total_chars,1.037970,-12.510234,1.034398,1.041541,0.999994,0.001287,1.000,inconsistent,the theoretical exponent lies outside the 95% confidence interval; discuss the discrepancy,6
+shared-stem-high-compression,radix,node_count,n,1.000437,0.256336,0.982970,1.017903,0.999842,0.006292,1.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+shared-stem-high-compression,radix,estimated_bytes,n,0.991881,5.126027,0.979692,1.004070,0.999922,0.004391,,inconclusive,no theoretical exponent was specified for this measurement,6
+query-length-sweep,trie,average_case_exact_hit_char_comparisons,m,1.000000,0.000000,1.000000,1.000000,1.000000,0.000000,1.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,trie,average_case_exact_hit_node_visits,m,1.000000,0.000000,1.000000,1.000000,1.000000,0.000000,1.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,trie,average_hit_sibling_inspections,m,1.000000,0.000000,1.000000,1.000000,1.000000,0.000000,1.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,trie,best_miss_sibling_inspections,m,0.000000,0.000000,0.000000,0.000000,1.000000,0.000000,0.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,trie,late_miss_sibling_inspections,m,1.000000,0.000000,1.000000,1.000000,1.000000,0.000000,1.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,trie,best_case_first_symbol_miss_time_ns,m,0.561580,2.418864,0.457223,0.665937,0.982391,0.037593,,inconclusive,no theoretical exponent was specified for this measurement,6
+query-length-sweep,trie,best_case_first_symbol_miss_node_visits,m,0.000000,0.000000,0.000000,0.000000,1.000000,0.000000,0.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,trie,average_case_successful_lookup_time_ns,m,0.874912,2.250501,0.825726,0.924098,0.998362,0.017718,1.000,inconsistent,the theoretical exponent lies outside the 95% confidence interval; discuss the discrepancy,6
+query-length-sweep,trie,worst_case_late_mismatch_time_ns,m,0.789198,2.662411,0.701556,0.876841,0.993639,0.031571,1.000,inconsistent,the theoretical exponent lies outside the 95% confidence interval; discuss the discrepancy,6
+query-length-sweep,trie,worst_case_late_mismatch_char_comparisons,m+1,1.000000,0.000000,1.000000,1.000000,1.000000,0.000000,1.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,trie,worst_case_late_mismatch_node_visits,m+1,1.000000,0.000000,1.000000,1.000000,1.000000,0.000000,1.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,radix,average_case_exact_hit_char_comparisons,m,1.000000,0.000000,1.000000,1.000000,1.000000,0.000000,1.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,radix,average_case_exact_hit_node_visits,m,0.000000,0.000000,0.000000,0.000000,1.000000,0.000000,0.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,radix,average_hit_sibling_inspections,m,0.000000,0.000000,0.000000,0.000000,1.000000,0.000000,0.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,radix,best_miss_sibling_inspections,m,0.000000,0.000000,0.000000,0.000000,1.000000,0.000000,0.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,radix,late_miss_sibling_inspections,m,0.000000,0.000000,0.000000,0.000000,1.000000,0.000000,0.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,radix,best_case_first_symbol_miss_time_ns,m,0.578245,2.354809,0.473884,0.682607,0.983374,0.037594,,inconclusive,no theoretical exponent was specified for this measurement,6
+query-length-sweep,radix,best_case_first_symbol_miss_node_visits,m,0.000000,0.000000,0.000000,0.000000,1.000000,0.000000,0.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,radix,average_case_successful_lookup_time_ns,m,0.713306,2.356339,0.617140,0.809472,0.990654,0.034642,1.000,inconsistent,the theoretical exponent lies outside the 95% confidence interval; discuss the discrepancy,6
+query-length-sweep,radix,worst_case_late_mismatch_time_ns,m,0.612779,2.847351,0.458301,0.767258,0.968066,0.055648,1.000,untrusted_fit,R-squared is below 0.98; measurement noise dominates the fitted trend,6
+query-length-sweep,radix,worst_case_late_mismatch_char_comparisons,m+1,1.000000,0.000000,1.000000,1.000000,1.000000,0.000000,1.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6
+query-length-sweep,radix,worst_case_late_mismatch_node_visits,m+1,0.000000,0.693147,0.000000,0.000000,1.000000,0.000000,0.000,consistent,the theoretical exponent lies inside the 95% confidence interval,6

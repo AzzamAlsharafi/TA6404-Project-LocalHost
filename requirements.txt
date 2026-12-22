@@ -1,0 +1,2 @@
+# Python is used only to render the figures from C++-generated CSV files.
+matplotlib>=3.7
